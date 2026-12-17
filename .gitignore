@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+data/
+.api-backup/
+dev.log
+*.log
+.DS_Store
